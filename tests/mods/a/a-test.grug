@@ -1,0 +1,5 @@
+tmp: string = "The mod was successfully loaded, this string is init in globals"
+
+on_spawn() {
+    log(tmp)
+}

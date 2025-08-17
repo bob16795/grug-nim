@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "test": {
+			"description": "An actor that can fight.",
+			"on_functions": {
+				"on_spawn": {
+					"description": "Called when the entity is spawned."
+				},
+				"on_despawn": {
+					"description": "Called when the entity is despawned."
+				}
+			}
+		}
+  },
+  "game_functions": {
+    "log": {
+			"description": "Prints a string",
+			"arguments": [
+				{
+					"name": "msg",
+					"type": "string"
+				}
+			]
+		}
+  }
+}
