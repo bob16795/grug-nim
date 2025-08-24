@@ -39,7 +39,7 @@ suite "basic grug tests":
 
     type
       TestEntityId = distinct GrugId
-      TestEntity {.grugEntity: "test".} = object
+      TestEntity {.grugEntity: "Test".} = object
         onSpawn: proc(self: TestEntity)
         onDespawn: proc(self: TestEntity)
 
